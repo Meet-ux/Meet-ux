@@ -39,7 +39,7 @@ public class MeetPrajapat {
 | Area | Skills |
 |---|---|
 | ☕ **Java & Backend** | Core Java, OOP, Spring Framework, Spring Boot, Spring MVC, REST / RESTful Web Services |
-| 🔗 **Web & Persistence** | Servlets, JSP, JDBC, Hibernate, Jakarta Persistence (JPA) |
+| 🔗 **Persistence & Security** | Spring Data JPA, Hibernate, Spring Security, JWT |
 | 🌐 **Frontend** | HTML5, CSS3, JavaScript, Bootstrap |
 | 📱 **Android** | Android Studio |
 | 🗄️ **Databases** | MySQL, MySQL Workbench, PL/SQL, MongoDB |
