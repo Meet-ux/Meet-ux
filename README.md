@@ -45,7 +45,8 @@ public class MeetPrajapat {
 | 🗄️ **Databases** | MySQL, MySQL Workbench, PL/SQL, MongoDB |
 | 🧪 **Testing & Tools** | JUnit, Postman, Maven, Apache Tomcat, Git |
 | 🧠 **CS Fundamentals** | Data Structures, Algorithms, Operating Systems, Computer Networking |
-| 🤖 **AI Tools** | GPT-5, Anthropic Claude |
+| 🤖 **AI Tools** | ChatGPT, Claude, Gemini, GitHub Copilot |
+| 🧠 **AI-Assisted IDEs** | Cursor, Antigravity |
 
 ---
 
